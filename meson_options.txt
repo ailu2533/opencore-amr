@@ -1,0 +1,16 @@
+# Meson options for opencore-amr
+
+option('compile-as-c', type : 'boolean', value : true,
+       description : 'Compile as C program instead of C++')
+
+option('gcc-armv5', type : 'boolean', value : false,
+       description : 'Enable GCC specific ARMv5 assembler optimizations')
+
+option('amrnb-encoder', type : 'boolean', value : true,
+       description : 'Enable AMR-NB encoder')
+
+option('amrnb-decoder', type : 'boolean', value : true,
+       description : 'Enable AMR-NB decoder')
+
+option('examples', type : 'boolean', value : false,
+       description : 'Enable example encoding/decoding programs')
